@@ -14,7 +14,7 @@
 
 Desarrollador full-stack enfocado en construir productos web rápidos, útiles y con identidad propia — desde plataformas de transparencia cívica hasta experiencias interactivas con estética pixel art.
 
-- 🔭 **Proyectos principales:** [`ChapaTuPresi`](https://github.com/drgatooo/ChapaTuPresi) y [`postally.fun`](https://github.com/drgatooo/postally.fun)
+- 🔭 **Proyectos principales:** [`SideA`](https://github.com/drgatooo/side-a), [`ChapaTuPresi`](https://github.com/drgatooo/ChapaTuPresi) y [`postally.fun`](https://github.com/drgatooo/postally.fun)
 - ⚡ **Enfoque:** Web ultra ligera, UX directa y arquitecturas modernas en TypeScript
 - 🎧 **Vibe:** Código + música en loop (`gorritoadidas`)
 
